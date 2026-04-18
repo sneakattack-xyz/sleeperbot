@@ -1,4 +1,4 @@
-# Discord Sleep Timer Bot
+# sleeperbot
 
 A simple open-source Discord bot that disconnects a user from voice after a set amount of time.
 
